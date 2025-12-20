@@ -26,6 +26,23 @@ The project is modularized into the following components:
     arithmetic (modulo 37), and finding the modular inverse matrix for
     decryption.
 
+## Functionality, Input, and Output
+
+### Functionality
+* **Game Simulation**: Executes a Battleships simulation on $N \times M$ grids using full dynamic memory allocation.
+* **Ship Management**: Handles five ship types (Shinano, Yamato, Belfast, Laffey, Albacore) with lengths from 1 to 5.
+* **Statistics & Security**: Calculates match accuracy and processes performance queries secured by the Hill Cipher algorithm (modulo 37).
+
+### Expected Input
+* **Game Data**: Number of matches $J$, followed by grid dimensions $N$ and $M$ for each session.
+* **Placement & Combat**: Ship configurations (Type, Orientation, $X, Y$) and alternating attack coordinates.
+* **Encrypted Commands**: An encryption key (or "-" for plain text) followed by specific player statistics queries, ending with 'Q'.
+
+### Expected Output
+* **Grids & Feedback**: Displays initial game boards and real-time messages for hits, misses, or destroyed ships.
+* **Game Results**: Announces the winner of each round and the final match victor.
+* **Statistical Reports**: Outputs requested accuracy metrics and query results, encrypted or in plain text based on the input key.
+
 ## Compilation and Execution
 A `Makefile` is provided to compile and clean the project.
 
